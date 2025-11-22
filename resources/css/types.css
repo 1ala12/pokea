@@ -1,0 +1,5 @@
+/* ejemplo básico */
+.type-fire { background: linear-gradient(90deg,#ff9a76,#ff6b6b); color:#fff; }
+.type-water { background: linear-gradient(90deg,#93d8ff,#4fb3ff); color:#fff; }
+.type-grass { background: linear-gradient(90deg,#b6f0b0,#6dd39a); color:#064e3b; }
+/* ... añade según los tipos */
